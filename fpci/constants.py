@@ -32,6 +32,7 @@ SCALE_LOCATION = "US Gulf Coast"
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 HISTORY_CSV = os.path.join(ROOT, "data", "cepci_history.csv")
 SERIES_CSV = os.path.join(ROOT, "data", "fpci_series.csv")
+DROPIN_CSV = os.path.join(ROOT, "data", "fpci_values.csv")
 METRICS_JSON = os.path.join(ROOT, "paper", "metrics.json")
 TABLES_DIR = os.path.join(ROOT, "paper", "tables")
 

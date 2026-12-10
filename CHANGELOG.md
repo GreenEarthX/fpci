@@ -42,6 +42,11 @@ against a source a reader can reach without a subscription.
 
 ### Added
 
+- **Drop-in table.** `data/fpci_values.csv`, one row per year from 1963 to 2040, with
+  `year`, `cepci` and `origin`. `origin` names the index each value belongs to,
+  `CEPCI` for the published levels and `FPCI` for the forward values, so a projection
+  cannot be read as a published level. The file takes the place of a two-column index
+  table in a tool that already holds one, for example `openpytea/data/cepci_values.csv`.
 - **Writing check.** `tools/style_check.py` enforces the prose rules (no em dash, no
   hedging, no filler opener, no self-assessment, no negation heading) and runs in CI.
 - **Sources generator.** `sources/make_sources.py` renders `sources/sources.md` from

@@ -21,7 +21,8 @@ This project is independent, and it is not affiliated with, endorsed by, or spon
 | I want to | Open |
 | --- | --- |
 | Understand the method in full | [Technical paper](<paper/Forward Plant Cost Index - Technical Paper.md>) |
-| Use the values right away | [`data/fpci_series.csv`](data/fpci_series.csv) |
+| Use the values right away | [`data/fpci_values.csv`](data/fpci_values.csv) |
+| See the band as well as the central value | [`data/fpci_series.csv`](data/fpci_series.csv) |
 | See every decision and why | [`ASSUMPTIONS.md`](ASSUMPTIONS.md) |
 | See where each level comes from | [`sources/sources.md`](sources/sources.md) |
 | Check the numbers myself | [Verification](#verification) and [`paper/metrics.json`](paper/metrics.json) |
@@ -59,6 +60,34 @@ Under uniform weighting, the 2024 anchor of 800.0 escalates to:
 The 2024 to 2040 escalation factor is 1.7553. The band is the 80 per cent conditional percentile of the fitted process.
 
 The 2024 anchor is estimated: the public source marks it as estimated from monthly data, so a revision to that one value moves every forward number in proportion.
+
+## The data files
+
+Two files, one source. Both are produced by `python -m fpci build` from the pinned history, and neither is edited by hand.
+
+**`data/fpci_values.csv`** is the file to take if you already hold an index table. One row per year, three columns:
+
+```
+year,cepci,origin
+2023,797.9,CEPCI
+2024,800.0,CEPCI
+2025,820.7722,FPCI
+...
+2040,1404.2528,FPCI
+```
+
+`origin` says which index the value belongs to: `CEPCI` for the published levels, 1963 to 2024, and `FPCI` for the forward values, 2025 to 2040. A projection can never be read as a published level. The table drops in for a tool that expects a `year`, `cepci` pair, for example `openpytea/data/cepci_values.csv`, and the central path is the only forward value it carries.
+
+**`data/fpci_series.csv`** is the full record: the same years, the history and the forward curve side by side, the source and status of every historical level, and the P10 and P90 band.
+
+Escalating a cost is one ratio between two rows of either file:
+
+```python
+from fpci import csvio
+
+series = csvio.read_series()
+cost_2040 = csvio.escalate(100_000, 2024, 2040, series)   # a 2024 US-basis cost, in 2040 terms
+```
 
 ![The forward curve, 2025 to 2040](figures/fan.svg)
 
@@ -112,26 +141,19 @@ No dependency beyond the standard library.
 pip install .                              # or: python -m fpci ...
 
 python -m fpci check                       # run the numerical fixture, write nothing
-python -m fpci build                       # rebuild the series, the tables and metrics.json
+python -m fpci build                       # rebuild the two data files, the tables and metrics.json
 python paper/make_paper.py                 # regenerate the technical paper
+python sources/make_sources.py             # regenerate the per-level citation table
 python figures/make_figures.py             # regenerate every figure
 python -m unittest discover -s tests -t .  # the full test suite, offline
-```
-
-Escalating a cost is one ratio between two rows of the shipped series:
-
-```python
-from fpci import csvio
-
-series = csvio.read_series()
-cost_2040 = csvio.escalate(100_000, 2024, 2040, series)   # a 2024 US-basis cost, in 2040 terms
+python tools/style_check.py                # the writing rules
 ```
 
 ## Repository layout
 
 ```
 fpci/                 The model: data, estimation, backtest, sensitivity, export, CLI
-data/                 The pinned history and the shipped forward series
+data/                 The pinned history, the drop-in table and the shipped series
 paper/                The technical paper, its generator, metrics.json, 7 tables
 figures/              8 deterministic SVG figures and their generator
 sources/              Provenance and the citation for each level

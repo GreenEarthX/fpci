@@ -57,6 +57,30 @@ def write_series(path: str, rows: list[dict]) -> None:
         writer.writerows(rows)
 
 
+def dropin_rows(observations: list[Observation], fit: M.Fit,
+                horizon: int = C.DEFAULT_HORIZON) -> list[dict]:
+    """The drop-in index table: one row per year, with the origin of the value.
+
+    A tool that already holds a two-column index table can take this file in place
+    of its own. The `origin` column says which rows are the published CEPCI levels
+    and which are the FPCI forward values, so a projection is never read as a
+    published level.
+    """
+    forward = {row.year: row for row in M.curve(fit, horizon)}
+    rows = [
+        {"year": obs.year, "cepci": f"{obs.level:.1f}", "origin": "CEPCI"}
+        for obs in observations
+    ]
+    for year in range(fit.last_year + 1, fit.last_year + horizon + 1):
+        rows.append({"year": year, "cepci": f"{forward[year].expected:.4f}", "origin": "FPCI"})
+    return rows
+
+
+def write_dropin(path: str, rows: list[dict]) -> None:
+    """Write the drop-in table, with the same writer and line endings as the series."""
+    write_series(path, rows)
+
+
 def read_series(path: str | None = None) -> dict[int, dict]:
     """Read the shipped series back into a year-indexed mapping."""
     path = path or C.SERIES_CSV

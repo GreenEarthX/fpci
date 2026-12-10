@@ -104,6 +104,9 @@ def run_build() -> int:
     rows = csvio.series_rows(observations, fitted, C.DEFAULT_HORIZON)
     csvio.write_series(C.SERIES_CSV, rows)
 
+    dropin = csvio.dropin_rows(observations, fitted, C.DEFAULT_HORIZON)
+    csvio.write_dropin(C.DROPIN_CSV, dropin)
+
     matrix = csvio.escalation_matrix(csvio.read_series())
 
     metrics = {
@@ -134,6 +137,7 @@ def run_build() -> int:
 
     print(f"built {C.NAME} v{C.VERSION}")
     print(f"  series  : {C.SERIES_CSV}")
+    print(f"  drop-in : {C.DROPIN_CSV}")
     print(f"  metrics : {C.METRICS_JSON}")
     print(f"  tables  : {C.TABLES_DIR}")
     print(f"  2040    : {matrix['central']:.2f} ({matrix['low']:.2f} to {matrix['high']:.2f})")
