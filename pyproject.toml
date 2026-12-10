@@ -1,0 +1,33 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "fpci"
+version = "1.1.0"
+description = "The Forward Plant Cost Index: a reproducible stochastic forward curve for plant capital, on the CEPCI scale."
+readme = "README.md"
+requires-python = ">=3.10"
+license = { file = "LICENSE" }
+authors = [{ name = "Marwen Chaabouni" }, { name = "Jean Marie Lamay" }]
+keywords = ["plant cost index", "CEPCI", "capital cost escalation", "techno-economic assessment"]
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "License :: OSI Approved :: Apache Software License",
+    "Topic :: Scientific/Engineering",
+    "Intended Audience :: Science/Research",
+]
+dependencies = []
+
+[project.optional-dependencies]
+test = []
+
+[project.urls]
+Homepage = "https://github.com/GreenEarthX/fpci"
+Changelog = "https://github.com/GreenEarthX/fpci/blob/main/CHANGELOG.md"
+
+[project.scripts]
+fpci = "fpci.cli:main"
+
+[tool.setuptools]
+packages = ["fpci"]

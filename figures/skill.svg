@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" width="960" height="540" role="img" aria-label="Accuracy against three benchmarks">
+<title>Accuracy against three benchmarks</title>
+<g font-family="Segoe UI,Arial,sans-serif">
+<text x="94" y="32" font-size="19" font-weight="600" fill="#1a1a2e" font-family="Segoe UI,Arial,sans-serif">Accuracy against three benchmarks</text>
+<text x="94" y="52" font-size="12.5" fill="#6b7280" font-family="Segoe UI,Arial,sans-serif">Mean absolute percentage error by horizon. Lower is better.</text>
+<rect x="0" y="0" width="960" height="540" fill="#ffffff"/>
+<line x1="94" y1="450.00" x2="924" y2="450.00" stroke="#e5e7eb" stroke-width="1"/>
+<text x="82" y="454.00" text-anchor="end" font-size="12" fill="#6b7280" font-family="Segoe UI,Arial,sans-serif">0%</text>
+<line x1="94" y1="367.49" x2="924" y2="367.49" stroke="#e5e7eb" stroke-width="1"/>
+<text x="82" y="371.49" text-anchor="end" font-size="12" fill="#6b7280" font-family="Segoe UI,Arial,sans-serif">5%</text>
+<line x1="94" y1="284.97" x2="924" y2="284.97" stroke="#e5e7eb" stroke-width="1"/>
+<text x="82" y="288.97" text-anchor="end" font-size="12" fill="#6b7280" font-family="Segoe UI,Arial,sans-serif">10%</text>
+<line x1="94" y1="202.46" x2="924" y2="202.46" stroke="#e5e7eb" stroke-width="1"/>
+<text x="82" y="206.46" text-anchor="end" font-size="12" fill="#6b7280" font-family="Segoe UI,Arial,sans-serif">15%</text>
+<line x1="94" y1="119.95" x2="924" y2="119.95" stroke="#e5e7eb" stroke-width="1"/>
+<text x="82" y="123.95" text-anchor="end" font-size="12" fill="#6b7280" font-family="Segoe UI,Arial,sans-serif">20%</text>
+<line x1="94.00" y1="68" x2="94.00" y2="450" stroke="#f4f5f7" stroke-width="1"/>
+<text x="94.00" y="470" text-anchor="middle" font-size="12" fill="#6b7280" font-family="Segoe UI,Arial,sans-serif">1</text>
+<line x1="186.22" y1="68" x2="186.22" y2="450" stroke="#f4f5f7" stroke-width="1"/>
+<text x="186.22" y="470" text-anchor="middle" font-size="12" fill="#6b7280" font-family="Segoe UI,Arial,sans-serif">2</text>
+<line x1="278.44" y1="68" x2="278.44" y2="450" stroke="#f4f5f7" stroke-width="1"/>
+<text x="278.44" y="470" text-anchor="middle" font-size="12" fill="#6b7280" font-family="Segoe UI,Arial,sans-serif">3</text>
+<line x1="370.67" y1="68" x2="370.67" y2="450" stroke="#f4f5f7" stroke-width="1"/>
+<text x="370.67" y="470" text-anchor="middle" font-size="12" fill="#6b7280" font-family="Segoe UI,Arial,sans-serif">4</text>
+<line x1="462.89" y1="68" x2="462.89" y2="450" stroke="#f4f5f7" stroke-width="1"/>
+<text x="462.89" y="470" text-anchor="middle" font-size="12" fill="#6b7280" font-family="Segoe UI,Arial,sans-serif">5</text>
+<line x1="555.11" y1="68" x2="555.11" y2="450" stroke="#f4f5f7" stroke-width="1"/>
+<text x="555.11" y="470" text-anchor="middle" font-size="12" fill="#6b7280" font-family="Segoe UI,Arial,sans-serif">6</text>
+<line x1="647.33" y1="68" x2="647.33" y2="450" stroke="#f4f5f7" stroke-width="1"/>
+<text x="647.33" y="470" text-anchor="middle" font-size="12" fill="#6b7280" font-family="Segoe UI,Arial,sans-serif">7</text>
+<line x1="739.56" y1="68" x2="739.56" y2="450" stroke="#f4f5f7" stroke-width="1"/>
+<text x="739.56" y="470" text-anchor="middle" font-size="12" fill="#6b7280" font-family="Segoe UI,Arial,sans-serif">8</text>
+<line x1="831.78" y1="68" x2="831.78" y2="450" stroke="#f4f5f7" stroke-width="1"/>
+<text x="831.78" y="470" text-anchor="middle" font-size="12" fill="#6b7280" font-family="Segoe UI,Arial,sans-serif">9</text>
+<line x1="924.00" y1="68" x2="924.00" y2="450" stroke="#f4f5f7" stroke-width="1"/>
+<text x="924.00" y="470" text-anchor="middle" font-size="12" fill="#6b7280" font-family="Segoe UI,Arial,sans-serif">10</text>
+<line x1="94" y1="450" x2="924" y2="450" stroke="#1a1a2e" stroke-width="1.3"/>
+<line x1="94" y1="68" x2="94" y2="450" stroke="#1a1a2e" stroke-width="1.3"/>
+<text x="509.00" y="494.00" text-anchor="middle" font-size="13" fill="#1a1a2e" font-family="Segoe UI,Arial,sans-serif">Horizon (years ahead)</text>
+<text x="22" y="259.00" text-anchor="middle" font-size="13" fill="#1a1a2e" font-family="Segoe UI,Arial,sans-serif" transform="rotate(-90 22 259.00)">Mean absolute percentage error (%)</text>
+<text x="94" y="532" font-size="10.5" fill="#6b7280" font-family="Segoe UI,Arial,sans-serif">Source: rolling-origin backtest on the CEPCI history, reported in paper/metrics.json.</text>
+<polyline points="94.00,389.37 186.22,354.59 278.44,322.22 370.67,286.47 462.89,259.63 555.11,239.66 647.33,211.64 739.56,180.27 831.78,158.47 924.00,128.88" fill="none" stroke="#9ca3af" stroke-width="2.0" stroke-linejoin="round" stroke-linecap="round" opacity="1.0" stroke-dasharray="8 4"/><circle cx="94.00" cy="389.37" r="2.2" fill="#ffffff" stroke="#9ca3af" stroke-width="1.6"/><circle cx="186.22" cy="354.59" r="2.2" fill="#ffffff" stroke="#9ca3af" stroke-width="1.6"/><circle cx="278.44" cy="322.22" r="2.2" fill="#ffffff" stroke="#9ca3af" stroke-width="1.6"/><circle cx="370.67" cy="286.47" r="2.2" fill="#ffffff" stroke="#9ca3af" stroke-width="1.6"/><circle cx="462.89" cy="259.63" r="2.2" fill="#ffffff" stroke="#9ca3af" stroke-width="1.6"/><circle cx="555.11" cy="239.66" r="2.2" fill="#ffffff" stroke="#9ca3af" stroke-width="1.6"/><circle cx="647.33" cy="211.64" r="2.2" fill="#ffffff" stroke="#9ca3af" stroke-width="1.6"/><circle cx="739.56" cy="180.27" r="2.2" fill="#ffffff" stroke="#9ca3af" stroke-width="1.6"/><circle cx="831.78" cy="158.47" r="2.2" fill="#ffffff" stroke="#9ca3af" stroke-width="1.6"/><circle cx="924.00" cy="128.88" r="2.2" fill="#ffffff" stroke="#9ca3af" stroke-width="1.6"/>
+<polyline points="94.00,385.92 186.22,344.70 278.44,314.62 370.67,288.05 462.89,255.15 555.11,219.10 647.33,199.24 739.56,189.99 831.78,192.38 924.00,197.46" fill="none" stroke="#6b7280" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" opacity="1.0" stroke-dasharray="2 4"/><circle cx="94.00" cy="385.92" r="2.2" fill="#ffffff" stroke="#6b7280" stroke-width="1.6"/><circle cx="186.22" cy="344.70" r="2.2" fill="#ffffff" stroke="#6b7280" stroke-width="1.6"/><circle cx="278.44" cy="314.62" r="2.2" fill="#ffffff" stroke="#6b7280" stroke-width="1.6"/><circle cx="370.67" cy="288.05" r="2.2" fill="#ffffff" stroke="#6b7280" stroke-width="1.6"/><circle cx="462.89" cy="255.15" r="2.2" fill="#ffffff" stroke="#6b7280" stroke-width="1.6"/><circle cx="555.11" cy="219.10" r="2.2" fill="#ffffff" stroke="#6b7280" stroke-width="1.6"/><circle cx="647.33" cy="199.24" r="2.2" fill="#ffffff" stroke="#6b7280" stroke-width="1.6"/><circle cx="739.56" cy="189.99" r="2.2" fill="#ffffff" stroke="#6b7280" stroke-width="1.6"/><circle cx="831.78" cy="192.38" r="2.2" fill="#ffffff" stroke="#6b7280" stroke-width="1.6"/><circle cx="924.00" cy="197.46" r="2.2" fill="#ffffff" stroke="#6b7280" stroke-width="1.6"/>
+<polyline points="94.00,378.27 186.22,330.35 278.44,301.73 370.67,265.04 462.89,232.10 555.11,202.88 647.33,175.67 739.56,156.40 831.78,139.70 924.00,139.73" fill="none" stroke="#15803d" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" opacity="1.0" stroke-dasharray="5 3"/><circle cx="94.00" cy="378.27" r="2.2" fill="#ffffff" stroke="#15803d" stroke-width="1.6"/><circle cx="186.22" cy="330.35" r="2.2" fill="#ffffff" stroke="#15803d" stroke-width="1.6"/><circle cx="278.44" cy="301.73" r="2.2" fill="#ffffff" stroke="#15803d" stroke-width="1.6"/><circle cx="370.67" cy="265.04" r="2.2" fill="#ffffff" stroke="#15803d" stroke-width="1.6"/><circle cx="462.89" cy="232.10" r="2.2" fill="#ffffff" stroke="#15803d" stroke-width="1.6"/><circle cx="555.11" cy="202.88" r="2.2" fill="#ffffff" stroke="#15803d" stroke-width="1.6"/><circle cx="647.33" cy="175.67" r="2.2" fill="#ffffff" stroke="#15803d" stroke-width="1.6"/><circle cx="739.56" cy="156.40" r="2.2" fill="#ffffff" stroke="#15803d" stroke-width="1.6"/><circle cx="831.78" cy="139.70" r="2.2" fill="#ffffff" stroke="#15803d" stroke-width="1.6"/><circle cx="924.00" cy="139.73" r="2.2" fill="#ffffff" stroke="#15803d" stroke-width="1.6"/>
+<polyline points="94.00,386.63 186.22,338.42 278.44,304.26 370.67,280.07 462.89,229.40 555.11,197.27 647.33,162.55 739.56,130.34 831.78,108.01 924.00,102.73" fill="none" stroke="#1d4ed8" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round" opacity="1.0"/><circle cx="94.00" cy="386.63" r="2.6" fill="#1d4ed8" stroke="none" stroke-width="1.6"/><circle cx="186.22" cy="338.42" r="2.6" fill="#1d4ed8" stroke="none" stroke-width="1.6"/><circle cx="278.44" cy="304.26" r="2.6" fill="#1d4ed8" stroke="none" stroke-width="1.6"/><circle cx="370.67" cy="280.07" r="2.6" fill="#1d4ed8" stroke="none" stroke-width="1.6"/><circle cx="462.89" cy="229.40" r="2.6" fill="#1d4ed8" stroke="none" stroke-width="1.6"/><circle cx="555.11" cy="197.27" r="2.6" fill="#1d4ed8" stroke="none" stroke-width="1.6"/><circle cx="647.33" cy="162.55" r="2.6" fill="#1d4ed8" stroke="none" stroke-width="1.6"/><circle cx="739.56" cy="130.34" r="2.6" fill="#1d4ed8" stroke="none" stroke-width="1.6"/><circle cx="831.78" cy="108.01" r="2.6" fill="#1d4ed8" stroke="none" stroke-width="1.6"/><circle cx="924.00" cy="102.73" r="2.6" fill="#1d4ed8" stroke="none" stroke-width="1.6"/>
+<line x1="94" y1="510" x2="118" y2="510" stroke="#1d4ed8" stroke-width="2.6"/>
+<circle cx="106" cy="510" r="2.8" fill="#1d4ed8" stroke="#1d4ed8" stroke-width="1.4"/>
+<text x="125" y="514" font-size="11.5" fill="#1a1a2e" font-family="Segoe UI,Arial,sans-serif">FPCI</text>
+<line x1="168.6" y1="510" x2="192.6" y2="510" stroke="#9ca3af" stroke-width="2.6" stroke-dasharray="8 4"/>
+<circle cx="180.6" cy="510" r="2.8" fill="#ffffff" stroke="#9ca3af" stroke-width="1.4"/>
+<text x="199.6" y="514" font-size="11.5" fill="#1a1a2e" font-family="Segoe UI,Arial,sans-serif">random walk</text>
+<line x1="288.0" y1="510" x2="312.0" y2="510" stroke="#15803d" stroke-width="2.6" stroke-dasharray="5 3"/>
+<circle cx="300.0" cy="510" r="2.8" fill="#ffffff" stroke="#15803d" stroke-width="1.4"/>
+<text x="319.0" y="514" font-size="11.5" fill="#1a1a2e" font-family="Segoe UI,Arial,sans-serif">iid growth</text>
+<line x1="401.0" y1="510" x2="425.0" y2="510" stroke="#6b7280" stroke-width="2.6" stroke-dasharray="2 4"/>
+<circle cx="413.0" cy="510" r="2.8" fill="#ffffff" stroke="#6b7280" stroke-width="1.4"/>
+<text x="432.0" y="514" font-size="11.5" fill="#1a1a2e" font-family="Segoe UI,Arial,sans-serif">trailing 10 years</text>
+</g>
+</svg>

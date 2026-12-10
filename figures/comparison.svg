@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" width="960" height="540" role="img" aria-label="The superseded curve against FPCI">
+<title>The superseded curve against FPCI</title>
+<g font-family="Segoe UI,Arial,sans-serif">
+<text x="94" y="32" font-size="19" font-weight="600" fill="#1a1a2e" font-family="Segoe UI,Arial,sans-serif">The superseded curve against FPCI</text>
+<text x="94" y="52" font-size="12.5" fill="#6b7280" font-family="Segoe UI,Arial,sans-serif">The superseded path grew at about 6% per year; the published record supports 3.4%.</text>
+<rect x="0" y="0" width="960" height="540" fill="#ffffff"/>
+<line x1="94" y1="427.53" x2="924" y2="427.53" stroke="#e5e7eb" stroke-width="1"/>
+<text x="82" y="431.53" text-anchor="end" font-size="12" fill="#6b7280" font-family="Segoe UI,Arial,sans-serif">800</text>
+<line x1="94" y1="371.35" x2="924" y2="371.35" stroke="#e5e7eb" stroke-width="1"/>
+<text x="82" y="375.35" text-anchor="end" font-size="12" fill="#6b7280" font-family="Segoe UI,Arial,sans-serif">900</text>
+<line x1="94" y1="315.18" x2="924" y2="315.18" stroke="#e5e7eb" stroke-width="1"/>
+<text x="82" y="319.18" text-anchor="end" font-size="12" fill="#6b7280" font-family="Segoe UI,Arial,sans-serif">1,000</text>
+<line x1="94" y1="259.00" x2="924" y2="259.00" stroke="#e5e7eb" stroke-width="1"/>
+<text x="82" y="263.00" text-anchor="end" font-size="12" fill="#6b7280" font-family="Segoe UI,Arial,sans-serif">1,100</text>
+<line x1="94" y1="202.82" x2="924" y2="202.82" stroke="#e5e7eb" stroke-width="1"/>
+<text x="82" y="206.82" text-anchor="end" font-size="12" fill="#6b7280" font-family="Segoe UI,Arial,sans-serif">1,200</text>
+<line x1="94" y1="146.65" x2="924" y2="146.65" stroke="#e5e7eb" stroke-width="1"/>
+<text x="82" y="150.65" text-anchor="end" font-size="12" fill="#6b7280" font-family="Segoe UI,Arial,sans-serif">1,300</text>
+<line x1="94" y1="90.47" x2="924" y2="90.47" stroke="#e5e7eb" stroke-width="1"/>
+<text x="82" y="94.47" text-anchor="end" font-size="12" fill="#6b7280" font-family="Segoe UI,Arial,sans-serif">1,400</text>
+<line x1="94.00" y1="68" x2="94.00" y2="450" stroke="#f4f5f7" stroke-width="1"/>
+<text x="94.00" y="470" text-anchor="middle" font-size="12" fill="#6b7280" font-family="Segoe UI,Arial,sans-serif">2019</text>
+<line x1="291.62" y1="68" x2="291.62" y2="450" stroke="#f4f5f7" stroke-width="1"/>
+<text x="291.62" y="470" text-anchor="middle" font-size="12" fill="#6b7280" font-family="Segoe UI,Arial,sans-serif">2024</text>
+<line x1="528.76" y1="68" x2="528.76" y2="450" stroke="#f4f5f7" stroke-width="1"/>
+<text x="528.76" y="470" text-anchor="middle" font-size="12" fill="#6b7280" font-family="Segoe UI,Arial,sans-serif">2030</text>
+<line x1="726.38" y1="68" x2="726.38" y2="450" stroke="#f4f5f7" stroke-width="1"/>
+<text x="726.38" y="470" text-anchor="middle" font-size="12" fill="#6b7280" font-family="Segoe UI,Arial,sans-serif">2035</text>
+<line x1="924.00" y1="68" x2="924.00" y2="450" stroke="#f4f5f7" stroke-width="1"/>
+<text x="924.00" y="470" text-anchor="middle" font-size="12" fill="#6b7280" font-family="Segoe UI,Arial,sans-serif">2040</text>
+<line x1="94" y1="450" x2="924" y2="450" stroke="#1a1a2e" stroke-width="1.3"/>
+<line x1="94" y1="68" x2="94" y2="450" stroke="#1a1a2e" stroke-width="1.3"/>
+<text x="509.00" y="494.00" text-anchor="middle" font-size="13" fill="#1a1a2e" font-family="Segoe UI,Arial,sans-serif">Calendar year</text>
+<text x="22" y="259.00" text-anchor="middle" font-size="13" fill="#1a1a2e" font-family="Segoe UI,Arial,sans-serif" transform="rotate(-90 22 259.00)">Cost index (-), base 1957-59 = 100</text>
+<text x="94" y="532" font-size="10.5" fill="#6b7280" font-family="Segoe UI,Arial,sans-serif">Source: CEPCI levels to 2024, cited in sources/sources.md; FPCI forward values produced by the code in this repository.</text>
+<polyline points="133.52,542.02 173.05,478.76 212.57,418.54 252.10,428.71 291.62,427.53" fill="none" stroke="#0f766e" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round" opacity="1.0"/>
+<polyline points="370.67,372.98 410.19,339.28 449.71,317.54 489.24,294.90 528.76,271.36 568.29,246.87 607.81,221.36 647.33,194.85 686.86,167.26 726.38,138.56" fill="none" stroke="#b91c1c" stroke-width="2.0" stroke-linejoin="round" stroke-linecap="round" opacity="1.0" stroke-dasharray="7 4"/><circle cx="370.67" cy="372.98" r="2.4" fill="#b91c1c" stroke="none" stroke-width="1.6"/><circle cx="410.19" cy="339.28" r="2.4" fill="#b91c1c" stroke="none" stroke-width="1.6"/><circle cx="449.71" cy="317.54" r="2.4" fill="#b91c1c" stroke="none" stroke-width="1.6"/><circle cx="489.24" cy="294.90" r="2.4" fill="#b91c1c" stroke="none" stroke-width="1.6"/><circle cx="528.76" cy="271.36" r="2.4" fill="#b91c1c" stroke="none" stroke-width="1.6"/><circle cx="568.29" cy="246.87" r="2.4" fill="#b91c1c" stroke="none" stroke-width="1.6"/><circle cx="607.81" cy="221.36" r="2.4" fill="#b91c1c" stroke="none" stroke-width="1.6"/><circle cx="647.33" cy="194.85" r="2.4" fill="#b91c1c" stroke="none" stroke-width="1.6"/><circle cx="686.86" cy="167.26" r="2.4" fill="#b91c1c" stroke="none" stroke-width="1.6"/><circle cx="726.38" cy="138.56" r="2.4" fill="#b91c1c" stroke="none" stroke-width="1.6"/>
+<polyline points="291.62,427.53 331.14,415.86 370.67,400.43 410.19,383.38 449.71,365.38 489.24,346.62 528.76,327.14 568.29,306.93 607.81,285.98 647.33,264.25 686.86,241.73 726.38,218.37 765.90,194.16 805.43,169.06 844.95,143.04 884.48,116.05 924.00,88.08" fill="none" stroke="#b45309" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round" opacity="1.0"/><circle cx="291.62" cy="427.53" r="2.4" fill="#b45309" stroke="none" stroke-width="1.6"/><circle cx="489.24" cy="346.62" r="2.4" fill="#b45309" stroke="none" stroke-width="1.6"/><circle cx="686.86" cy="241.73" r="2.4" fill="#b45309" stroke="none" stroke-width="1.6"/><circle cx="884.48" cy="116.05" r="2.4" fill="#b45309" stroke="none" stroke-width="1.6"/><circle cx="924.00" cy="88.08" r="2.4" fill="#b45309" stroke="none" stroke-width="1.6"/>
+<line x1="291.62" y1="68" x2="291.62" y2="450" stroke="#6b7280" stroke-width="1" stroke-dasharray="4 4"/>
+<text x="914.00" y="76.08" text-anchor="end" font-size="11.5" fill="#b45309" font-family="Segoe UI,Arial,sans-serif">(2040, 1,404)</text>
+<text x="736.38" y="144.56" text-anchor="start" font-size="11.5" fill="#b91c1c" font-family="Segoe UI,Arial,sans-serif">(2035, 1,314)</text>
+<line x1="94" y1="510" x2="118" y2="510" stroke="#0f766e" stroke-width="2.6"/>
+<circle cx="106" cy="510" r="2.8" fill="#0f766e" stroke="#0f766e" stroke-width="1.4"/>
+<text x="125" y="514" font-size="11.5" fill="#1a1a2e" font-family="Segoe UI,Arial,sans-serif">published CEPCI</text>
+<line x1="239.0" y1="510" x2="263.0" y2="510" stroke="#b45309" stroke-width="2.6"/>
+<circle cx="251.0" cy="510" r="2.8" fill="#b45309" stroke="#b45309" stroke-width="1.4"/>
+<text x="270.0" y="514" font-size="11.5" fill="#1a1a2e" font-family="Segoe UI,Arial,sans-serif">FPCI, this work</text>
+<line x1="384.0" y1="510" x2="408.0" y2="510" stroke="#b91c1c" stroke-width="2.6" stroke-dasharray="7 4"/>
+<circle cx="396.0" cy="510" r="2.8" fill="#ffffff" stroke="#b91c1c" stroke-width="1.4"/>
+<text x="415.0" y="514" font-size="11.5" fill="#1a1a2e" font-family="Segoe UI,Arial,sans-serif">superseded curve</text>
+</g>
+</svg>

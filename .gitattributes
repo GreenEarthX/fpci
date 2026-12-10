@@ -1,0 +1,14 @@
+# Canonical line endings: LF in the repository, on every platform.
+# Keeps a Windows checkout, a Linux CI run and the shipped artifacts byte-identical.
+* text=auto eol=lf
+
+# Explicit, for clarity
+*.py   text eol=lf
+*.md   text eol=lf
+*.csv  text eol=lf
+*.json text eol=lf
+*.svg  text eol=lf
+*.yml  text eol=lf
+*.cff  text eol=lf
+LICENSE       text eol=lf
+NOTICE        text eol=lf

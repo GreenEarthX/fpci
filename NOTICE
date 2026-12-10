@@ -1,0 +1,35 @@
+Forward Plant Cost Index (FPCI)
+
+Copyright 2026 GreenEarthX Limited. All rights reserved.
+
+Owner and copyright holder: GreenEarthX Limited.
+Authors: Marwen Chaabouni, Jean Marie Lamay.
+
+Licensing
+---------
+
+Code, tests and the generators are released under the Apache License 2.0 (LICENSE).
+The technical paper, the model specification and the FPCI series for 2026 to 2040 are
+released under Creative Commons Attribution 4.0 International (CC BY 4.0),
+https://creativecommons.org/licenses/by/4.0/
+
+The CEPCI levels in data/cepci_history.csv are published reference values. This
+project claims no rights over them and does not relicense them. The citation for
+each level is recorded in sources/sources.md.
+
+Independence
+------------
+
+This project is independent, and it is not affiliated with, endorsed by, or
+sponsored by Chemical Engineering or Access Intelligence LLC.
+
+"Chemical Engineering Plant Cost Index" and "CEPCI" are the trademarks of their
+owner and are used here to name the scale the curve is defined on. The forward
+values are FPCI, they are produced by this work, and they are not CEPCI.
+
+AI use disclosure
+-----------------
+
+Parts of this work were prepared with the assistance of generative AI tools, used
+for drafting, code and language editing. The method, the specification and the
+conclusions are the work of the named authors.

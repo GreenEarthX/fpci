@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" width="960" height="540" role="img" aria-label="The forward curve, 2025 to 2040">
+<title>The forward curve, 2025 to 2040</title>
+<g font-family="Segoe UI,Arial,sans-serif">
+<text x="94" y="32" font-size="19" font-weight="600" fill="#1a1a2e" font-family="Segoe UI,Arial,sans-serif">The forward curve, 2025 to 2040</text>
+<text x="94" y="52" font-size="12.5" fill="#6b7280" font-family="Segoe UI,Arial,sans-serif">Anchor (2024, 800.0, estimated). The band is the 80 per cent conditional percentile of the fitted process.</text>
+<rect x="0" y="0" width="960" height="540" fill="#ffffff"/>
+<line x1="94" y1="428.63" x2="924" y2="428.63" stroke="#e5e7eb" stroke-width="1"/>
+<text x="82" y="432.63" text-anchor="end" font-size="12" fill="#6b7280" font-family="Segoe UI,Arial,sans-serif">200</text>
+<line x1="94" y1="388.23" x2="924" y2="388.23" stroke="#e5e7eb" stroke-width="1"/>
+<text x="82" y="392.23" text-anchor="end" font-size="12" fill="#6b7280" font-family="Segoe UI,Arial,sans-serif">400</text>
+<line x1="94" y1="347.83" x2="924" y2="347.83" stroke="#e5e7eb" stroke-width="1"/>
+<text x="82" y="351.83" text-anchor="end" font-size="12" fill="#6b7280" font-family="Segoe UI,Arial,sans-serif">600</text>
+<line x1="94" y1="307.43" x2="924" y2="307.43" stroke="#e5e7eb" stroke-width="1"/>
+<text x="82" y="311.43" text-anchor="end" font-size="12" fill="#6b7280" font-family="Segoe UI,Arial,sans-serif">800</text>
+<line x1="94" y1="267.02" x2="924" y2="267.02" stroke="#e5e7eb" stroke-width="1"/>
+<text x="82" y="271.02" text-anchor="end" font-size="12" fill="#6b7280" font-family="Segoe UI,Arial,sans-serif">1,000</text>
+<line x1="94" y1="226.62" x2="924" y2="226.62" stroke="#e5e7eb" stroke-width="1"/>
+<text x="82" y="230.62" text-anchor="end" font-size="12" fill="#6b7280" font-family="Segoe UI,Arial,sans-serif">1,200</text>
+<line x1="94" y1="186.22" x2="924" y2="186.22" stroke="#e5e7eb" stroke-width="1"/>
+<text x="82" y="190.22" text-anchor="end" font-size="12" fill="#6b7280" font-family="Segoe UI,Arial,sans-serif">1,400</text>
+<line x1="94" y1="145.82" x2="924" y2="145.82" stroke="#e5e7eb" stroke-width="1"/>
+<text x="82" y="149.82" text-anchor="end" font-size="12" fill="#6b7280" font-family="Segoe UI,Arial,sans-serif">1,600</text>
+<line x1="94" y1="105.42" x2="924" y2="105.42" stroke="#e5e7eb" stroke-width="1"/>
+<text x="82" y="109.42" text-anchor="end" font-size="12" fill="#6b7280" font-family="Segoe UI,Arial,sans-serif">1,800</text>
+<line x1="94.00" y1="68" x2="94.00" y2="450" stroke="#f4f5f7" stroke-width="1"/>
+<text x="94.00" y="470" text-anchor="middle" font-size="12" fill="#6b7280" font-family="Segoe UI,Arial,sans-serif">1963</text>
+<line x1="169.45" y1="68" x2="169.45" y2="450" stroke="#f4f5f7" stroke-width="1"/>
+<text x="169.45" y="470" text-anchor="middle" font-size="12" fill="#6b7280" font-family="Segoe UI,Arial,sans-serif">1970</text>
+<line x1="277.25" y1="68" x2="277.25" y2="450" stroke="#f4f5f7" stroke-width="1"/>
+<text x="277.25" y="470" text-anchor="middle" font-size="12" fill="#6b7280" font-family="Segoe UI,Arial,sans-serif">1980</text>
+<line x1="385.04" y1="68" x2="385.04" y2="450" stroke="#f4f5f7" stroke-width="1"/>
+<text x="385.04" y="470" text-anchor="middle" font-size="12" fill="#6b7280" font-family="Segoe UI,Arial,sans-serif">1990</text>
+<line x1="492.83" y1="68" x2="492.83" y2="450" stroke="#f4f5f7" stroke-width="1"/>
+<text x="492.83" y="470" text-anchor="middle" font-size="12" fill="#6b7280" font-family="Segoe UI,Arial,sans-serif">2000</text>
+<line x1="600.62" y1="68" x2="600.62" y2="450" stroke="#f4f5f7" stroke-width="1"/>
+<text x="600.62" y="470" text-anchor="middle" font-size="12" fill="#6b7280" font-family="Segoe UI,Arial,sans-serif">2010</text>
+<line x1="708.42" y1="68" x2="708.42" y2="450" stroke="#f4f5f7" stroke-width="1"/>
+<text x="708.42" y="470" text-anchor="middle" font-size="12" fill="#6b7280" font-family="Segoe UI,Arial,sans-serif">2020</text>
+<line x1="816.21" y1="68" x2="816.21" y2="450" stroke="#f4f5f7" stroke-width="1"/>
+<text x="816.21" y="470" text-anchor="middle" font-size="12" fill="#6b7280" font-family="Segoe UI,Arial,sans-serif">2030</text>
+<line x1="924.00" y1="68" x2="924.00" y2="450" stroke="#f4f5f7" stroke-width="1"/>
+<text x="924.00" y="470" text-anchor="middle" font-size="12" fill="#6b7280" font-family="Segoe UI,Arial,sans-serif">2040</text>
+<line x1="94" y1="450" x2="924" y2="450" stroke="#1a1a2e" stroke-width="1.3"/>
+<line x1="94" y1="68" x2="94" y2="450" stroke="#1a1a2e" stroke-width="1.3"/>
+<text x="509.00" y="494.00" text-anchor="middle" font-size="13" fill="#1a1a2e" font-family="Segoe UI,Arial,sans-serif">Calendar year</text>
+<text x="22" y="259.00" text-anchor="middle" font-size="13" fill="#1a1a2e" font-family="Segoe UI,Arial,sans-serif" transform="rotate(-90 22 259.00)">Cost index (-), base 1957-59 = 100</text>
+<text x="94" y="532" font-size="10.5" fill="#6b7280" font-family="Segoe UI,Arial,sans-serif">Source: CEPCI levels to 2024, cited in sources/sources.md; FPCI forward values produced by the code in this repository.</text>
+<polygon points="751.53,307.43 751.53,307.43 762.31,293.65 773.09,281.33 783.87,269.25 794.65,257.30 805.43,245.32 816.21,233.19 826.99,220.82 837.77,208.14 848.55,195.11 859.32,181.67 870.10,167.79 880.88,153.44 891.66,138.58 902.44,123.20 913.22,107.24 924.00,90.70 924.00,269.11 913.22,273.74 902.44,278.19 891.66,282.46 880.88,286.55 870.10,290.45 859.32,294.16 848.55,297.66 837.77,300.95 826.99,304.01 816.21,306.79 805.43,309.25 794.65,311.31 783.87,312.80 773.09,313.44 762.31,312.60 751.53,307.43 751.53,307.43" fill="#f59e0b" opacity="0.2"/>
+<line x1="751.53" y1="68" x2="751.53" y2="450" stroke="#6b7280" stroke-width="1" stroke-dasharray="4 4"/>
+<polyline points="94.00,448.35 104.78,448.16 115.56,447.98 126.34,447.38 137.12,446.87 147.90,446.06 158.68,444.99 169.45,443.64 180.23,442.31 191.01,441.32 201.79,439.92 212.57,435.62 223.35,432.18 234.13,430.23 244.91,427.80 255.69,424.83 266.47,420.81 277.25,416.27 288.03,409.03 298.81,405.60 309.58,404.99 320.36,403.84 331.14,403.32 341.92,404.71 352.70,403.62 363.48,399.84 374.26,397.24 385.04,396.79 395.82,396.05 406.60,396.67 417.38,396.47 428.16,394.67 438.94,392.05 449.71,391.92 460.49,390.96 471.27,390.35 482.05,390.13 492.83,389.42 503.61,389.38 514.39,389.12 525.17,387.82 535.95,379.30 546.73,374.45 557.51,368.11 568.29,362.90 579.06,352.80 589.84,363.60 600.62,357.77 611.40,350.72 622.18,350.94 632.96,354.43 643.74,352.65 654.52,356.55 665.30,359.60 676.08,354.39 686.86,347.20 697.64,346.31 708.42,348.59 719.19,325.85 729.97,304.19 740.75,307.85 751.53,307.43" fill="none" stroke="#0f766e" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round" opacity="1.0"/>
+<polyline points="751.53,307.43 762.31,303.23 773.09,297.68 783.87,291.55 794.65,285.08 805.43,278.33 816.21,271.33 826.99,264.06 837.77,256.52 848.55,248.71 859.32,240.61 870.10,232.21 880.88,223.51 891.66,214.48 902.44,205.12 913.22,195.42 924.00,185.36" fill="none" stroke="#b45309" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round" opacity="1.0"/><circle cx="751.53" cy="307.43" r="2.4" fill="#b45309" stroke="none" stroke-width="1.6"/><circle cx="805.43" cy="278.33" r="2.4" fill="#b45309" stroke="none" stroke-width="1.6"/><circle cx="859.32" cy="240.61" r="2.4" fill="#b45309" stroke="none" stroke-width="1.6"/><circle cx="913.22" cy="195.42" r="2.4" fill="#b45309" stroke="none" stroke-width="1.6"/><circle cx="924.00" cy="185.36" r="2.4" fill="#b45309" stroke="none" stroke-width="1.6"/>
+<text x="914.00" y="173.36" text-anchor="end" font-size="11.5" fill="#b45309" font-family="Segoe UI,Arial,sans-serif">(2040, 1,404)</text>
+<text x="914.00" y="82.70" text-anchor="end" font-size="10.5" fill="#6b7280" font-family="Segoe UI,Arial,sans-serif">(2040, 1,873)</text>
+<text x="914.00" y="285.11" text-anchor="end" font-size="10.5" fill="#6b7280" font-family="Segoe UI,Arial,sans-serif">(2040, 990)</text>
+<line x1="94" y1="510" x2="118" y2="510" stroke="#0f766e" stroke-width="2.6"/>
+<circle cx="106" cy="510" r="2.8" fill="#0f766e" stroke="#0f766e" stroke-width="1.4"/>
+<text x="125" y="514" font-size="11.5" fill="#1a1a2e" font-family="Segoe UI,Arial,sans-serif">published CEPCI</text>
+<line x1="239.0" y1="510" x2="263.0" y2="510" stroke="#b45309" stroke-width="2.6"/>
+<circle cx="251.0" cy="510" r="2.8" fill="#b45309" stroke="#b45309" stroke-width="1.4"/>
+<text x="270.0" y="514" font-size="11.5" fill="#1a1a2e" font-family="Segoe UI,Arial,sans-serif">FPCI central</text>
+<line x1="364.8" y1="510" x2="388.8" y2="510" stroke="#f59e0b" stroke-width="2.6"/>
+<circle cx="376.8" cy="510" r="2.8" fill="#f59e0b" stroke="#f59e0b" stroke-width="1.4"/>
+<text x="395.8" y="514" font-size="11.5" fill="#1a1a2e" font-family="Segoe UI,Arial,sans-serif">P10-P90 band</text>
+</g>
+</svg>

@@ -1,0 +1,37 @@
+name: tests
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+
+# Least privilege: the workflow only reads the repository.
+permissions:
+  contents: read
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    strategy:
+      matrix:
+        python-version: ["3.10", "3.12"]
+    steps:
+      - uses: actions/checkout@v7
+      - name: Set up Python ${{ matrix.python-version }}
+        uses: actions/setup-python@v7
+        with:
+          python-version: ${{ matrix.python-version }}
+      - name: Run the numerical fixture
+        run: python -m fpci check
+      - name: Run the test suite
+        run: python -m unittest discover -s tests -t . -v
+      - name: Check the writing rules
+        run: python tools/style_check.py
+      - name: Rebuild the artifacts and confirm they are unchanged
+        run: |
+          python -m fpci build
+          python paper/make_paper.py
+          python sources/make_sources.py
+          python figures/make_figures.py
+          git diff --exit-code

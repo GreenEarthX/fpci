@@ -1,0 +1,11 @@
+parameter,value
+alpha,1.203881
+phi (persistence),0.300028
+theta (long-run log growth),0.034073
+H1 (diffusion),0.07258
+H2 (drift),0.041019
+q (innovation variance),0.001991
+growth half-life (years),0.575761
+transitions,60
+effective sample size,60.0
+weighted NLL,-101.438484

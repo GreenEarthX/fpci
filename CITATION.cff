@@ -1,0 +1,36 @@
+cff-version: 1.2.0
+message: "If you use these values, cite the paper and the code separately."
+title: "The Forward Plant Cost Index (FPCI): a reproducible stochastic forward curve for chemical-process and energy plant capital"
+abstract: >-
+  A forward cost-escalation curve for chemical-process and energy plant capital,
+  defined on the CEPCI scale. The history is the published CEPCI series; the
+  forward values from 2025 to 2040 are produced by this work, with a stated band,
+  a reproducible construction and a documented set of failures.
+type: software
+authors:
+  - family-names: Chaabouni
+    given-names: Marwen
+  - family-names: Lamay
+    given-names: Jean Marie
+version: "1.1.0"
+date-released: "2026-12-10"
+license: Apache-2.0
+license-url: "https://github.com/GreenEarthX/fpci/blob/main/NOTICE"
+repository-code: "https://github.com/GreenEarthX/fpci"
+keywords:
+  - plant cost index
+  - CEPCI
+  - capital cost escalation
+  - Ornstein-Uhlenbeck
+  - techno-economic assessment
+  - reproducibility
+preferred-citation:
+  type: article
+  title: "The Forward Plant Cost Index (FPCI): a reproducible stochastic forward curve for chemical-process and energy plant capital"
+  authors:
+    - family-names: Chaabouni
+      given-names: Marwen
+    - family-names: Lamay
+      given-names: Jean Marie
+  year: 2026
+  notes: "Technical paper in paper/Forward Plant Cost Index - Technical Paper.md"

@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" width="960" height="540" role="img" aria-label="The fitted process against the published level">
+<title>The fitted process against the published level</title>
+<g font-family="Segoe UI,Arial,sans-serif">
+<text x="94" y="32" font-size="19" font-weight="600" fill="#1a1a2e" font-family="Segoe UI,Arial,sans-serif">The fitted process against the published level</text>
+<text x="94" y="52" font-size="12.5" fill="#6b7280" font-family="Segoe UI,Arial,sans-serif">The level implied by the fitted growth process, accumulated in sample.</text>
+<rect x="0" y="0" width="960" height="540" fill="#ffffff"/>
+<line x1="94" y1="448.10" x2="924" y2="448.10" stroke="#e5e7eb" stroke-width="1"/>
+<text x="82" y="452.10" text-anchor="end" font-size="12" fill="#6b7280" font-family="Segoe UI,Arial,sans-serif">100</text>
+<line x1="94" y1="397.33" x2="924" y2="397.33" stroke="#e5e7eb" stroke-width="1"/>
+<text x="82" y="401.33" text-anchor="end" font-size="12" fill="#6b7280" font-family="Segoe UI,Arial,sans-serif">200</text>
+<line x1="94" y1="346.56" x2="924" y2="346.56" stroke="#e5e7eb" stroke-width="1"/>
+<text x="82" y="350.56" text-anchor="end" font-size="12" fill="#6b7280" font-family="Segoe UI,Arial,sans-serif">300</text>
+<line x1="94" y1="295.78" x2="924" y2="295.78" stroke="#e5e7eb" stroke-width="1"/>
+<text x="82" y="299.78" text-anchor="end" font-size="12" fill="#6b7280" font-family="Segoe UI,Arial,sans-serif">400</text>
+<line x1="94" y1="245.01" x2="924" y2="245.01" stroke="#e5e7eb" stroke-width="1"/>
+<text x="82" y="249.01" text-anchor="end" font-size="12" fill="#6b7280" font-family="Segoe UI,Arial,sans-serif">500</text>
+<line x1="94" y1="194.24" x2="924" y2="194.24" stroke="#e5e7eb" stroke-width="1"/>
+<text x="82" y="198.24" text-anchor="end" font-size="12" fill="#6b7280" font-family="Segoe UI,Arial,sans-serif">600</text>
+<line x1="94" y1="143.47" x2="924" y2="143.47" stroke="#e5e7eb" stroke-width="1"/>
+<text x="82" y="147.47" text-anchor="end" font-size="12" fill="#6b7280" font-family="Segoe UI,Arial,sans-serif">700</text>
+<line x1="94" y1="92.70" x2="924" y2="92.70" stroke="#e5e7eb" stroke-width="1"/>
+<text x="82" y="96.70" text-anchor="end" font-size="12" fill="#6b7280" font-family="Segoe UI,Arial,sans-serif">800</text>
+<line x1="94.00" y1="68" x2="94.00" y2="450" stroke="#f4f5f7" stroke-width="1"/>
+<text x="94.00" y="470" text-anchor="middle" font-size="12" fill="#6b7280" font-family="Segoe UI,Arial,sans-serif">1963</text>
+<line x1="189.25" y1="68" x2="189.25" y2="450" stroke="#f4f5f7" stroke-width="1"/>
+<text x="189.25" y="470" text-anchor="middle" font-size="12" fill="#6b7280" font-family="Segoe UI,Arial,sans-serif">1970</text>
+<line x1="325.31" y1="68" x2="325.31" y2="450" stroke="#f4f5f7" stroke-width="1"/>
+<text x="325.31" y="470" text-anchor="middle" font-size="12" fill="#6b7280" font-family="Segoe UI,Arial,sans-serif">1980</text>
+<line x1="461.38" y1="68" x2="461.38" y2="450" stroke="#f4f5f7" stroke-width="1"/>
+<text x="461.38" y="470" text-anchor="middle" font-size="12" fill="#6b7280" font-family="Segoe UI,Arial,sans-serif">1990</text>
+<line x1="597.44" y1="68" x2="597.44" y2="450" stroke="#f4f5f7" stroke-width="1"/>
+<text x="597.44" y="470" text-anchor="middle" font-size="12" fill="#6b7280" font-family="Segoe UI,Arial,sans-serif">2000</text>
+<line x1="733.51" y1="68" x2="733.51" y2="450" stroke="#f4f5f7" stroke-width="1"/>
+<text x="733.51" y="470" text-anchor="middle" font-size="12" fill="#6b7280" font-family="Segoe UI,Arial,sans-serif">2010</text>
+<line x1="869.57" y1="68" x2="869.57" y2="450" stroke="#f4f5f7" stroke-width="1"/>
+<text x="869.57" y="470" text-anchor="middle" font-size="12" fill="#6b7280" font-family="Segoe UI,Arial,sans-serif">2020</text>
+<line x1="924.00" y1="68" x2="924.00" y2="450" stroke="#f4f5f7" stroke-width="1"/>
+<text x="924.00" y="470" text-anchor="middle" font-size="12" fill="#6b7280" font-family="Segoe UI,Arial,sans-serif">2024</text>
+<line x1="94" y1="450" x2="924" y2="450" stroke="#1a1a2e" stroke-width="1.3"/>
+<line x1="94" y1="68" x2="94" y2="450" stroke="#1a1a2e" stroke-width="1.3"/>
+<text x="509.00" y="494.00" text-anchor="middle" font-size="13" fill="#1a1a2e" font-family="Segoe UI,Arial,sans-serif">Calendar year</text>
+<text x="22" y="259.00" text-anchor="middle" font-size="13" fill="#1a1a2e" font-family="Segoe UI,Arial,sans-serif" transform="rotate(-90 22 259.00)">Cost index (-), base 1957-59 = 100</text>
+<text x="94" y="532" font-size="10.5" fill="#6b7280" font-family="Segoe UI,Arial,sans-serif">Source: CEPCI levels 1963-2000 from Vatavuk (2002), Table 2; 2001-2024 from the University of Manchester GCED page. The last value is estimated.</text>
+<polyline points="94.00,446.88 107.61,446.42 121.21,445.97 134.82,444.44 148.43,443.17 162.03,441.14 175.64,438.45 189.25,435.05 202.85,431.70 216.46,429.21 230.07,425.71 243.67,414.89 257.28,406.26 270.89,401.34 284.49,395.25 298.10,387.78 311.70,377.68 325.31,366.25 338.92,348.08 352.52,339.45 366.13,337.92 379.74,335.03 393.34,333.71 406.95,337.21 420.56,334.47 434.16,324.98 447.77,318.43 461.38,317.31 474.98,315.43 488.59,317.01 502.20,316.50 515.80,311.98 529.41,305.38 543.02,305.07 556.62,302.64 570.23,301.11 583.84,300.56 597.44,298.78 611.05,298.68 624.66,298.02 638.26,294.77 651.87,273.34 665.48,261.16 679.08,245.21 692.69,232.12 706.30,206.73 719.90,233.89 733.51,219.22 747.11,201.50 760.72,202.06 774.33,210.84 787.93,206.37 801.54,216.17 815.15,223.84 828.75,210.74 842.36,192.67 855.97,190.43 869.57,196.17 883.18,139.00 896.79,84.57 910.39,93.76 924.00,92.70" fill="none" stroke="#0f766e" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round" opacity="1.0"/>
+<polyline points="94.00,446.88 121.21,445.49 134.82,444.05 148.43,442.25 162.03,440.48 175.64,438.43 189.25,436.12 202.85,433.54 216.46,430.92 230.07,428.52 243.67,425.75 257.28,420.83 270.89,416.56 284.49,413.26 298.10,409.58 311.70,405.50 325.31,400.71 338.92,395.59 352.52,388.94 366.13,384.39 379.74,381.29 393.34,377.81 406.95,374.59 420.56,372.41 434.16,368.70 447.77,363.29 461.38,358.47 474.98,354.82 488.59,350.88 502.20,347.70 515.80,343.92 529.41,339.01 543.02,333.44 556.62,329.37 570.23,324.63 583.84,320.01 597.44,315.53 611.05,310.60 624.66,306.03 638.26,301.18 651.87,295.43 665.48,284.19 679.08,275.51 692.69,265.62 706.30,256.35 719.90,243.63 733.51,245.01 747.11,234.65 760.72,223.24 774.33,216.74 787.93,212.53 801.54,204.26 815.15,200.21 828.75,195.52 842.36,183.83 855.97,170.28 869.57,161.62 883.18,155.42 896.79,128.39 910.39,103.07 924.00,96.23" fill="none" stroke="#1d4ed8" stroke-width="2.0" stroke-linejoin="round" stroke-linecap="round" opacity="1.0" stroke-dasharray="6 4"/><circle cx="94.00" cy="446.88" r="2.2" fill="#1d4ed8" stroke="none" stroke-width="1.6"/><circle cx="175.64" cy="438.43" r="2.2" fill="#1d4ed8" stroke="none" stroke-width="1.6"/><circle cx="243.67" cy="425.75" r="2.2" fill="#1d4ed8" stroke="none" stroke-width="1.6"/><circle cx="311.70" cy="405.50" r="2.2" fill="#1d4ed8" stroke="none" stroke-width="1.6"/><circle cx="379.74" cy="381.29" r="2.2" fill="#1d4ed8" stroke="none" stroke-width="1.6"/><circle cx="447.77" cy="363.29" r="2.2" fill="#1d4ed8" stroke="none" stroke-width="1.6"/><circle cx="515.80" cy="343.92" r="2.2" fill="#1d4ed8" stroke="none" stroke-width="1.6"/><circle cx="583.84" cy="320.01" r="2.2" fill="#1d4ed8" stroke="none" stroke-width="1.6"/><circle cx="651.87" cy="295.43" r="2.2" fill="#1d4ed8" stroke="none" stroke-width="1.6"/><circle cx="719.90" cy="243.63" r="2.2" fill="#1d4ed8" stroke="none" stroke-width="1.6"/><circle cx="787.93" cy="212.53" r="2.2" fill="#1d4ed8" stroke="none" stroke-width="1.6"/><circle cx="855.97" cy="170.28" r="2.2" fill="#1d4ed8" stroke="none" stroke-width="1.6"/><circle cx="924.00" cy="96.23" r="2.2" fill="#1d4ed8" stroke="none" stroke-width="1.6"/>
+<line x1="94" y1="510" x2="118" y2="510" stroke="#0f766e" stroke-width="2.6"/>
+<circle cx="106" cy="510" r="2.8" fill="#0f766e" stroke="#0f766e" stroke-width="1.4"/>
+<text x="125" y="514" font-size="11.5" fill="#1a1a2e" font-family="Segoe UI,Arial,sans-serif">published level</text>
+<line x1="239.0" y1="510" x2="263.0" y2="510" stroke="#1d4ed8" stroke-width="2.6" stroke-dasharray="6 4"/>
+<circle cx="251.0" cy="510" r="2.8" fill="#ffffff" stroke="#1d4ed8" stroke-width="1.4"/>
+<text x="270.0" y="514" font-size="11.5" fill="#1a1a2e" font-family="Segoe UI,Arial,sans-serif">fitted process, cumulative</text>
+</g>
+</svg>
