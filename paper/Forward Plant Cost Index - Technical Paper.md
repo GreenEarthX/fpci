@@ -4,7 +4,7 @@
 
 Marwen Chaabouni, Jean Marie Lamay
 
-Technical paper, version 1.1.0. Data vintage 2024. Model OU-GROWTH. Horizon 16 years.
+Technical paper, version 1.2.0. Data vintage 2024. Model OU-GROWTH. Horizon 16 years.
 
 ---
 
