@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "fpci"
-version = "1.1.0"
+version = "1.2.0"
 description = "The Forward Plant Cost Index: a reproducible stochastic forward curve for plant capital, on the CEPCI scale."
 readme = "README.md"
 requires-python = ">=3.10"

@@ -5,6 +5,23 @@ Changelog, and the version follows semantic versioning. A change to the model,
 the weights, the anchor or the horizon is a version change, never a silent edit,
 because a published value must stay reproducible at the version that produced it.
 
+## 1.2.0 - 2026-12-11
+
+Column rename in the drop-in table. No value changes: every level in
+`data/fpci_values.csv` is identical to 1.1.0, year for year.
+
+### Changed
+
+- **`cepci` becomes `index_value`.** The drop-in table carries two indices, the
+  published CEPCI levels and the FPCI forward values, and a value column named
+  after one of them mislabels a third of the rows. The header now names neither.
+  The scale is unchanged: all 78 values stay on the CEPCI basis, 1957-59 = 100.
+  `origin` already names the index behind each row, and it is unchanged.
+- **Breaking for a consumer that parses by column name.** A tool reading
+  `cepci` from this file must read `index_value` instead. `data/fpci_series.csv`
+  keeps its `cepci` column: it holds historical levels only, with the forward
+  curve in `fpci`, `fpci_low` and `fpci_high` beside it.
+
 ## 1.1.0 - 2026-12-10
 
 Data revision. Every level in the shipped history is now public and checkable

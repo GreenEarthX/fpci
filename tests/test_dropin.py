@@ -1,7 +1,8 @@
 """Tests for the drop-in index table.
 
 `data/fpci_values.csv` is the file a consumer takes in place of their own index
-table. It carries one row per year, the origin of every value, and it must agree
+table. It carries one row per year, the level in `index_value`, the origin of every value,
+and it must agree
 with the pinned history and with the shipped series, year for year.
 """
 
@@ -29,7 +30,7 @@ class TestDropinTable(unittest.TestCase):
         cls.series = {int(r["year"]): r for r in _rows(C.SERIES_CSV)}
 
     def test_columns(self):
-        self.assertEqual(list(self.rows[0]), ["year", "cepci", "origin"])
+        self.assertEqual(list(self.rows[0]), ["year", "index_value", "origin"])
 
     def test_covers_every_year_from_the_first_published_to_the_horizon(self):
         years = [int(r["year"]) for r in self.rows]
@@ -45,22 +46,22 @@ class TestDropinTable(unittest.TestCase):
         history = {r.year: r.level for r in read_history()}
         for year, level in history.items():
             row = next(r for r in self.rows if int(r["year"]) == year)
-            self.assertAlmostEqual(float(row["cepci"]), level, places=9, msg=str(year))
+            self.assertAlmostEqual(float(row["index_value"]), level, places=9, msg=str(year))
 
     def test_forward_values_match_the_shipped_series(self):
         for row in self.rows:
             year = int(row["year"])
             if year <= C.LAST_YEAR:
                 continue
-            self.assertEqual(float(row["cepci"]), float(self.series[year]["fpci"]), year)
+            self.assertEqual(float(row["index_value"]), float(self.series[year]["fpci"]), year)
 
     def test_anchor_and_last_year(self):
-        by_year = {int(r["year"]): float(r["cepci"]) for r in self.rows}
+        by_year = {int(r["year"]): float(r["index_value"]) for r in self.rows}
         self.assertAlmostEqual(by_year[C.LAST_YEAR], C.ANCHOR_LEVEL, places=9)
         self.assertAlmostEqual(by_year[2040], 1404.2528, places=4)
 
     def test_a_reader_can_escalate_from_the_table_alone(self):
-        by_year = {int(r["year"]): float(r["cepci"]) for r in self.rows}
+        by_year = {int(r["year"]): float(r["index_value"]) for r in self.rows}
         self.assertAlmostEqual(by_year[2040] / by_year[2024], 1.755316, places=6)
 
 

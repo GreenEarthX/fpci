@@ -2,7 +2,7 @@
   "identity": {
     "name": "Forward Plant Cost Index",
     "abbreviation": "FPCI",
-    "version": "1.1.0",
+    "version": "1.2.0",
     "model": "OU-GROWTH",
     "scale": "CEPCI",
     "scale_basis": "1957-1959 = 100",
@@ -52,7 +52,7 @@
     "last_level": 800.0,
     "last_growth": 0.002628,
     "method": "OU-GROWTH",
-    "version": "1.1.0",
+    "version": "1.2.0",
     "long_run_simple_growth": 0.03466
   },
   "forecast": [

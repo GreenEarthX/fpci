@@ -62,17 +62,20 @@ def dropin_rows(observations: list[Observation], fit: M.Fit,
     """The drop-in index table: one row per year, with the origin of the value.
 
     A tool that already holds a two-column index table can take this file in place
-    of its own. The `origin` column says which rows are the published CEPCI levels
-    and which are the FPCI forward values, so a projection is never read as a
-    published level.
+    of its own. `index_value` is the level, on the CEPCI scale for every row. The
+    `origin` column says which rows are the published CEPCI levels and which are
+    the FPCI forward values, so a projection is never read as a published level.
+
+    The value column is not named after either index: the file carries two of them,
+    and a header naming one would mislabel a third of the rows.
     """
     forward = {row.year: row for row in M.curve(fit, horizon)}
     rows = [
-        {"year": obs.year, "cepci": f"{obs.level:.1f}", "origin": "CEPCI"}
+        {"year": obs.year, "index_value": f"{obs.level:.1f}", "origin": "CEPCI"}
         for obs in observations
     ]
     for year in range(fit.last_year + 1, fit.last_year + horizon + 1):
-        rows.append({"year": year, "cepci": f"{forward[year].expected:.4f}", "origin": "FPCI"})
+        rows.append({"year": year, "index_value": f"{forward[year].expected:.4f}", "origin": "FPCI"})
     return rows
 
 

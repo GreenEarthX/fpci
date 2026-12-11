@@ -15,7 +15,7 @@ import os
 
 NAME = "Forward Plant Cost Index"
 ABBREVIATION = "FPCI"
-VERSION = "1.1.0"
+VERSION = "1.2.0"
 MODEL = "OU-GROWTH"
 MODEL_LONG_NAME = "mean-reverting annual log growth, annually sampled"
 

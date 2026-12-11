@@ -2,7 +2,7 @@
 
 **A reproducible stochastic forward curve for chemical-process and energy plant capital, on the CEPCI scale.**
 
-![Version](https://img.shields.io/badge/version-1.1.0-blue)
+![Version](https://img.shields.io/badge/version-1.2.0-blue)
 ![Python](https://img.shields.io/badge/python-3.10%2B-blue)
 ![Licence](https://img.shields.io/badge/licence-Apache--2.0%20%2F%20CC%20BY%204.0-green)
 ![Zero dependencies](https://img.shields.io/badge/dependencies-none-brightgreen)
@@ -68,7 +68,7 @@ Two files, one source. Both are produced by `python -m fpci build` from the pinn
 **`data/fpci_values.csv`** is the file to take if you already hold an index table. One row per year, three columns:
 
 ```
-year,cepci,origin
+year,index_value,origin
 2023,797.9,CEPCI
 2024,800.0,CEPCI
 2025,820.7722,FPCI
@@ -76,7 +76,9 @@ year,cepci,origin
 2040,1404.2528,FPCI
 ```
 
-`origin` says which index the value belongs to: `CEPCI` for the published levels, 1963 to 2024, and `FPCI` for the forward values, 2025 to 2040. A projection can never be read as a published level. The table drops in for a tool that expects a `year`, `cepci` pair, for example `openpytea/data/cepci_values.csv`, and the central path is the only forward value it carries.
+`index_value` is the level, on the CEPCI scale for every row. The column is not named after either index: the file carries two of them, and a header naming one would mislabel a third of the rows.
+
+`origin` says which index the value belongs to: `CEPCI` for the published levels, 1963 to 2024, and `FPCI` for the forward values, 2025 to 2040. A projection can never be read as a published level. The table drops in for a tool that reads a `year`, value pair, for example `openpytea/data/cepci_values.csv`, and the central path is the only forward value it carries.
 
 **`data/fpci_series.csv`** is the full record: the same years, the history and the forward curve side by side, the source and status of every historical level, and the P10 and P90 band.
 
