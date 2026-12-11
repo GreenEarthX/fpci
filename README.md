@@ -8,7 +8,7 @@
 ![Zero dependencies](https://img.shields.io/badge/dependencies-none-brightgreen)
 ![Tests](https://github.com/GreenEarthX/fpci/actions/workflows/tests.yml/badge.svg)
 
-A published plant cost index ends at the last printed year. A capital estimate prepared today is carried to a commissioning year that can fall several years later, and no published rule carries the index across that gap. FPCI closes it on the CEPCI scale: a central value for every year to 2040, a stated band, and a construction anyone can rerun from a pinned file.
+A published plant cost index usually ends at the publisher's last printed year. Yet a project capital estimate prepared today is carried to a commissioning year that can fall several years later. No published rule carries the index across that gap. FPCI closes it on the CEPCI scale: a central value for every year to 2040, a stated band, and a construction anyone can rerun from a pinned file.
 
 The 1963 to 2024 segment carries the published CEPCI levels, cited level by level in [`sources/sources.md`](sources/sources.md). The 2025 to 2040 values are produced by this work.
 
